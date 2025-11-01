@@ -1,0 +1,8 @@
+# robots.txt para Mitaka Brasil
+User-agent: *
+Allow: /
+Disallow: /checkout
+Disallow: /account
+Disallow: /cart
+
+Sitemap: https://mitaka.lavital.com.br/sitemap.xml
